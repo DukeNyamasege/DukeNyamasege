@@ -1,7 +1,4 @@
 # 💫 About Me:
-🌱 I’m currently learning<br>Advanced AI engineering, LLM agents, machine learning for financial markets, cloud infrastructure (Docker, Kubernetes), MCP integrations, and high-performance backend architectures.<br>💬 Ask me about<br><br>React & TypeScript<br>Node.js & Express<br>FastAPI<br>WebSocket APIs<br>Deriv API integrations<br>Trading bot development<br>AI-powered automation<br>MERN Stack<br>VPS deployment<br>Real-time dashboards<br>Multi-account trading systems
-
-
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Mr. Duke Orucho) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@@mrduketutor) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@@mrduketrading) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Duke Nyamasege) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:dukeorucho12@gmail.com) 
 
